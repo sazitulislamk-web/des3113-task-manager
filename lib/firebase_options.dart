@@ -10,18 +10,18 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'REPLACE_WITH_YOUR_API_KEY',
-    authDomain: '',
-    projectId: 'REPLACE_PROJECT_ID',
-    storageBucket: '',
-    messagingSenderId: 'REPLACE_SENDER_ID',
-    appId: 'REPLACE_APP_ID',
+    apiKey: 'AIzaSyAvMRHgFIgPwhm2eWGc-SbxnzIR1HySQdo',
+    authDomain: 'my-task-manager-12a56.firebaseapp.com',
+    projectId: 'my-task-manager-12a56',
+    storageBucket: 'my-task-manager-12a56.firebasestorage.app',
+    messagingSenderId: '571580233737',
+    appId: '1:571580233737:web:9d1876027563fdd58520d8',
   );
 
   static const FirebaseOptions defaultOptions = FirebaseOptions(
-    apiKey: 'REPLACE_WITH_YOUR_API_KEY',
-    appId: 'REPLACE_APP_ID',
-    messagingSenderId: 'REPLACE_SENDER_ID',
-    projectId: 'REPLACE_PROJECT_ID',
+    apiKey: 'AIzaSyAvMRHgFIgPwhm2eWGc-SbxnzIR1HySQdo',
+    appId: '1:571580233737:web:9d1876027563fdd58520d8',
+    messagingSenderId: '571580233737',
+    projectId: 'my-task-manager-12a56',
   );
 }

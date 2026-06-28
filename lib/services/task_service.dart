@@ -16,10 +16,14 @@ class TaskService {
   Stream<List<Task>> getTasks() {
     return _tasksRef
         .where('userId', isEqualTo: _uid)
-        .orderBy('createdAt', descending: true)
         .snapshots()
-        .map((snapshot) =>
-            snapshot.docs.map((doc) => Task.fromFirestore(doc)).toList());
+        .map((snapshot) {
+          final tasks = snapshot.docs
+              .map((doc) => Task.fromFirestore(doc))
+              .toList();
+          tasks.sort((a, b) => b.createdAt.compareTo(a.createdAt));
+          return tasks;
+        });
   }
 
   // CREATE: Add a new task
